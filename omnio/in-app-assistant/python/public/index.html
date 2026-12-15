@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elm Street Dental</title>
+    <!-- Loads the Web SDK without a build step. An app with a bundler installs it from npm. -->
+    <script type="importmap">
+      {
+        "imports": {
+          "@soniox/client": "https://cdn.jsdelivr.net/npm/@soniox/client@2.7.0/dist/index.mjs"
+        }
+      }
+    </script>
+    <style>
+      body {
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        max-width: 34rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      button[aria-pressed="true"] {
+        font-weight: 600;
+        outline: 2px solid currentColor;
+      }
+      #slots {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1rem;
+        margin: 1rem 0;
+      }
+      #slots button {
+        display: block;
+        margin: 0.25rem 0;
+      }
+      #conversation {
+        list-style: none;
+        padding: 0;
+      }
+      #conversation .user_input {
+        text-align: right;
+      }
+      #caption {
+        color: #777;
+        min-height: 1.5em;
+        text-align: right;
+      }
+      #status {
+        color: #777;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elm Street Dental</h1>
+
+    <div id="clinics">
+      <button type="button" data-clinic="oak_avenue" aria-pressed="true">
+        Oak Avenue
+      </button>
+      <button type="button" data-clinic="riverside" aria-pressed="false">
+        Riverside
+      </button>
+    </div>
+
+    <section id="slots" hidden></section>
+
+    <ol id="conversation"></ol>
+    <p id="caption"></p>
+
+    <form id="typing">
+      <input
+        name="text"
+        placeholder="Type a message"
+        maxlength="1000"
+        autocomplete="off"
+        disabled
+      />
+      <button disabled>Send</button>
+    </form>
+
+    <p>
+      <button type="button" id="start">Talk to the assistant</button>
+      <button type="button" id="stop" hidden>End</button>
+      <span id="status"></span>
+    </p>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

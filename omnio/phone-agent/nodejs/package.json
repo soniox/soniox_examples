@@ -1,0 +1,11 @@
+{
+  "name": "phone-agent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@soniox/node": "^2.7.0"
+  }
+}
