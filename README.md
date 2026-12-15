@@ -44,6 +44,22 @@ They include:
 
 ---
 
+## Omnio examples
+
+Starting points for voice agents built on **Soniox Omnio**, in Python and Node.js, under the `/omnio/` directory:
+
+- **In-app assistant**  
+  [/omnio/in-app-assistant/](/omnio/in-app-assistant/)
+  A web page where a user speaks or types to book an appointment.
+
+- **Phone agent**  
+  [/omnio/phone-agent/](/omnio/phone-agent/)
+  A bridge between a phone call and Omnio, for your telephony provider.
+
+See [/omnio/](/omnio/README.md) for how to run them.
+
+---
+
 ## Use AI to speed up development
 
 Soniox provides additional AI-powered tools to help you build faster and integrate more easily:
