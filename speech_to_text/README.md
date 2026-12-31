@@ -1,5 +1,7 @@
 # Soniox examples
 
+Already have two transcripts of the same recording? [Compare word error rates](nodejs_sdk/word_error_rate/) with a reference and export a CSV. The sample runs offline without an API key.
+
 ## 1. Get API key
 
 Create a free [Soniox account](https://console.soniox.com/signup) and log in to the [Console](https://console.soniox.com) to get your API key.

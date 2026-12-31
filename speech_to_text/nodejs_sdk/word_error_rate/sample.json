@@ -1,0 +1,18 @@
+{
+  "reference": "Ship the Orbit parts today.",
+  "baseline": {
+    "tokens": [
+      { "text": "Ship the Orbit" },
+      { "text": " cart today." }
+    ]
+  },
+  "withContext": {
+    "tokens": [
+      { "text": "Ship the Or", "translation_status": "original" },
+      { "text": "bit", "translation_status": "original" },
+      { "text": " parts today.", "translation_status": "original" },
+      { "text": " [applause]", "is_audio_event": true },
+      { "text": " Envía las piezas Orbit hoy.", "translation_status": "translation" }
+    ]
+  }
+}

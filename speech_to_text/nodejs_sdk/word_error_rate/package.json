@@ -1,0 +1,13 @@
+{
+  "name": "soniox-word-error-rate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test compare.test.mts",
+    "init-worker": "primitive-first-worker --init --from ./compare.mts#compare"
+  },
+  "dependencies": {
+    "@primitivesystemsdev/first-worker": "0.85.2"
+  }
+}
